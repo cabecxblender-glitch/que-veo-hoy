@@ -3,6 +3,9 @@ import { useEffect, useState } from 'react'
 const ANIMOS = [
   ['risa', 'Quiero reírme'], ['tension', 'Quiero tensión'],
   ['emocion', 'Quiero emocionarme'], ['familia', 'Plan en familia'],
+  ['accion', 'Quiero acción'], ['miedo', 'Quiero pasar miedo'],
+  ['pensar', 'Quiero comerme el coco'], ['evadirme', 'Quiero evadirme'],
+  ['aprender', 'Quiero aprender algo'],
 ]
 const TIEMPOS = [['100', 'Hasta 1 h 40'], ['130', 'Hasta 2 h 10'], ['300', 'Sin prisa']]
 const PLATAFORMAS = [['8', 'Netflix'], ['119', 'Prime Video'], ['337', 'Disney+'], ['1899', 'HBO Max'], ['63', 'Filmin']]

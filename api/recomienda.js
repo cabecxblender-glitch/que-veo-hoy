@@ -1,5 +1,8 @@
 // Función serverless: el token de TMDB nunca llega al navegador.
-const GENEROS = { risa: '35', tension: '53|9648', emocion: '18|10749', familia: '16|10751' }
+const GENEROS = {
+  risa: '35', tension: '53|9648', emocion: '18|10749', familia: '16|10751',
+  accion: '28', miedo: '27', pensar: '878|9648', evadirme: '14|12', aprender: '99|36',
+}
 
 async function tmdb(ruta, params = {}) {
   const query = new URLSearchParams({ language: 'es-ES', ...params })
